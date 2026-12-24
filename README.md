@@ -1,3 +1,5 @@
+<!-- GitAds-Verify: F34DD63A8AFF87ABAF58252BAA1D80A7 -->
+
 <p align="center">
   <img src="./assets/readme/hero.svg" width="100%" alt="JevCommunity: local System One decisions on Apple Silicon with a measured choice response card">
 </p>
