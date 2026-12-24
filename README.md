@@ -139,3 +139,9 @@ JECOMMUNITY_BASE_URL=http://127.0.0.1:8008 uv run pytest -m server tests/test_sy
 - **This repo:** MIT — see [`LICENSE`](./LICENSE). Funding: GitHub Sponsors [`syrex1013`](https://github.com/sponsors/syrex1013).
 - **Serve stack:** vendored from Jared Palmer’s [Kev](https://github.com/jaredpalmer/kev) @ `2074cc4` (Apache-2.0) — [`NOTICE`](./NOTICE), [`third_party/kev/LICENSE`](./third_party/kev/LICENSE).
 - **Weights:** default fast `jaredpalmer/kev-0.8b@v1.0` on `Qwen/Qwen3.5-0.8B-Base`; default quality escalate `AbstractFramework/kev-4b-mlx-4bit` (merged/4-bit from `jaredpalmer/kev-4b@v1.0`, Gated DeltaNet projections kept 8-bit).
+
+
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=syrex1013%2Fjevcommunity%40github&report=1)](https://gitads.dev/v1/ad-track?source=syrex1013%2Fjevcommunity%40github)
+
+[![Report](https://gitads.dev/report-ad-flag.svg)](https://gitads.dev/report-ad?source=syrex1013%2Fjevcommunity%40github "Report this sponsored post")
+
